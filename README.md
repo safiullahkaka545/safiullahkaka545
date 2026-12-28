@@ -1,55 +1,52 @@
-# Hi, I'm Safi Ullah Kakar 👋
+# Hi, I'm Safiullah Kakar 👋
 
-<p align="left">
-  <a href="https://github.com/safiullahkaka545">
-    <img src="https://img.shields.io/badge/GitHub-safiullahkaka545-181717?logo=github&logoColor=white" alt="GitHub profile" />
-  </a>
-  <img src="https://img.shields.io/badge/Computer%20Science-Undergraduate-blue" alt="Computer Science undergraduate" />
-  <img src="https://img.shields.io/badge/Business-Entrepreneurship%20%26%20Innovation-orange" alt="Business and entrepreneurship" />
-  <img src="https://img.shields.io/badge/Always-Learning-brightgreen" alt="Always learning" />
-</p>
+**Computer Science student | Project Management & Coordination | Pashto–English Translation & AI Data | Business Research & CRM**
 
-## About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/safiullah-kakar-601061343/)
+[![Upwork](https://img.shields.io/badge/Upwork-Freelance%20Services-14A800?logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0146fb7143ee98083f)
+![Computer Science](https://img.shields.io/badge/Computer%20Science-Undergraduate-blue)
 
-I'm a **Computer Science undergraduate at BUITEMS, Pakistan**, interested in the intersection of **technology, business, and entrepreneurship**.
+## About me
 
-Alongside my computing studies, I'm exploring business, international trade, management, and how technology can help solve real-world business challenges. I'm interested in pursuing future academic opportunities in business-related fields and developing the skills to build meaningful ventures.
+I'm a Computer Science undergraduate at BUITEMS, Balochistan, Pakistan. I'm interested in the intersection of technology, international business and entrepreneurship, and how digital tools can solve practical problems.
 
-My goal is to connect technical knowledge with business thinking—to understand both how technology is built and how useful products, services, and businesses grow.
+My freelance experience includes Pashto language projects, lead generation, research and data entry. I am developing my project management and coordination skills alongside programming and business analytics.
 
-## Interests
+## Professional experience
 
-- 💻 Computer Science, programming, and digital technologies
-- 📈 Business management, entrepreneurship, and innovation
-- 🌍 International business, trade, and global markets
-- 🧩 Business problem-solving and practical project development
-- 🤝 Learning, collaboration, and continuous improvement
+| Area | Experience and focus |
+| --- | --- |
+| **Language & AI data** | Pashto–English translation and transcription on a Gboard Beta localization project through United Language Solutions (March–April 2025). |
+| **Lead generation & research** | Online business research, prospect organization and lead generation with IT Master Bahawalpur (June–November 2024). |
+| **Data entry & CRM** | Data entry experience at IT Masters (January 2025); spreadsheet organization and accurate records. |
+| **Project management** | Interest in project planning, task coordination, progress tracking, documentation and quality review. |
+| **Digital services** | Freelance graphic design, document editing and formatting. |
 
-## What I'm Learning
+## Portfolio
 
-- Computer Science fundamentals and programming
-- Logical thinking and software development concepts
-- Git, GitHub, and project documentation
-- Business concepts, entrepreneurship, and international business
+These AI-assisted practice examples are provided as learning and demonstration materials, not as claims of completed client engagements. They use fictional or illustrative data and contain no confidential client information.
 
-## Goals
+| Project | What it demonstrates |
+| --- | --- |
+| [Project Delivery & Risk Tracker](portfolio/project-management.md) | Scope, task breakdown, dependencies, quality checks and reporting |
+| [Pashto Language Data QA](portfolio/pashto-ai-language-data.md) | Translation, localization, dialect awareness and annotation workflow |
+| [Business Unit Economics](portfolio/business-analysis.md) | Revenue, cost, break-even and scenario analysis |
+| [Lead Generation & CRM Pipeline](portfolio/crm-research.md) | Qualification, research, data quality, outreach tracking and reporting |
 
-- Build a strong foundation in both technology and business
-- Create practical projects that explore real business needs
-- Develop business-oriented digital tools and ideas
-- Pursue scholarship and higher-education opportunities in business-related fields
-- Keep learning, building, and sharing my progress
+## Education & ongoing learning
 
-## Projects
+- **BS Computer Science** — BUITEMS (currently enrolled)
+- **FSc Pre-Engineering** — Government Science College Quetta, 89.18% (981/1100)
+- Programming fundamentals, C++, Git and GitHub
+- AI data, business analytics, international trade, management and entrepreneurship
 
-I'm developing my skills and plan to publish projects that combine technology with practical business applications—for example, business planning tools, market research, data analysis, and simple digital solutions for business workflows.
+## Looking to collaborate
 
-As I complete projects, I'll add their repositories and descriptions here. Check my GitHub repositories to follow my progress.
+I'm open to remote and project-based opportunities in project coordination, Pashto language data, transcription, translation, AI annotation, market research, lead generation and CRM support.
 
-## Connect
+I welcome collaboration on practical, ethical projects that combine technology and business.
 
-- **GitHub:** [@safiullahkaka545](https://github.com/safiullahkaka545)
+- [LinkedIn](https://www.linkedin.com/in/safiullah-kakar-601061343/)
+- [Upwork](https://www.upwork.com/freelancers/~0146fb7143ee98083f)
 
----
-
-*Connecting technology with business. Learning with purpose. Building for the future.*
+*Learning with purpose. Connecting technology and business. Building for the future.*
